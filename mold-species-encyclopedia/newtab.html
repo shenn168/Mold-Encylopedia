@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mold Species Encyclopedia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header id="header">
+      <div class="header-left">
+        <span class="logo">🧪</span>
+        <h1>Mold Species Encyclopedia</h1>
+        <span class="badge">ERMI · 36 Species</span>
+      </div>
+      <div class="header-right">
+        <button id="updateBtn" class="icon-btn" title="Check for updates">🔄</button>
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- Stats Bar -->
+    <div id="statsBar">
+      <div class="stat"><span class="stat-num" id="totalCount">36</span><span class="stat-label">Total Species</span></div>
+      <div class="stat"><span class="stat-num" id="g1Count">26</span><span class="stat-label">Group 1 (Water Damage)</span></div>
+      <div class="stat"><span class="stat-num" id="g2Count">10</span><span class="stat-label">Group 2 (Common)</span></div>
+      <div class="stat"><span class="stat-num" id="filteredCount">36</span><span class="stat-label">Showing</span></div>
+    </div>
+
+    <!-- Controls -->
+    <div id="controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Search species, health effects, mycotoxins..." autocomplete="off" />
+        <button id="clearSearch" class="clear-btn" title="Clear">✕</button>
+      </div>
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="1">Group 1</button>
+        <button class="filter-btn" data-filter="2">Group 2</button>
+        <button class="filter-btn" data-filter="high">⚠ High Risk</button>
+        <button class="filter-btn" data-filter="mycotoxin">☣ Mycotoxin Producers</button>
+      </div>
+      <div class="sort-group">
+        <label>Sort:</label>
+        <select id="sortSelect">
+          <option value="name">Name (A–Z)</option>
+          <option value="name-desc">Name (Z–A)</option>
+          <option value="prevalence">Prevalence (High→Low)</option>
+          <option value="risk">Risk Level</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Grid -->
+    <main id="grid"></main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal-overlay hidden">
+      <div class="modal-content">
+        <button id="modalClose" class="modal-close">✕</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <script src="moldData.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

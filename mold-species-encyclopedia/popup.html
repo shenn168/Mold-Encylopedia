@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      width: 300px;
+      padding: 16px;
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      margin: 0;
+    }
+    h2 { font-size: 15px; margin: 0 0 12px 0; color: #00d2ff; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin: 6px 0;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn-primary { background: #00d2ff; color: #1a1a2e; }
+    .btn-secondary { background: #2a2a4a; color: #e0e0e0; border: 1px solid #3a3a5a; }
+    .toggle-row {
+      display: flex; align-items: center; justify-content: space-between;
+      margin: 12px 0 6px 0; font-size: 13px;
+    }
+    .toggle-row label { cursor: pointer; }
+    input[type="checkbox"] { accent-color: #00d2ff; width: 16px; height: 16px; }
+    .version { font-size: 11px; color: #666; margin-top: 12px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h2>🧪 Mold Encyclopedia</h2>
+  <button class="btn btn-primary" id="openFull">Open Full Encyclopedia</button>
+  <div class="toggle-row">
+    <label for="newtabToggle">Override New Tab</label>
+    <input type="checkbox" id="newtabToggle" checked />
+  </div>
+  <p class="version">v1.0.0 · ERMI 36 Species · AHHS Data</p>
+  <script src="popup.js"></script>
+</body>
+</html>
